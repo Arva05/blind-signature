@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+results/performance_results.csv
+results/performance_chart.png
+results/experiment_summary.json
